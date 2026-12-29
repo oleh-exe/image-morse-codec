@@ -18,6 +18,7 @@ composer.lock
 # Cache Files
 cache/
 tmp/
+.phpunit.result.cache
 
 # Environment Files
 .env
