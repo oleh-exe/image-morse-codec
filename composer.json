@@ -1,0 +1,48 @@
+{
+  "name": "oleh-exe/image-morse-codec",
+  "description": "Turn images into Morse code — and back again",
+  "keywords": [
+    "image",
+    "morse-code",
+    "gd",
+    "codec"
+  ],
+  "type": "library",
+  "homepage": "https://github.com/oleh-exe/image-morse-codec",
+  "license": "Apache-2.0",
+  "authors": [
+    {
+      "name": "Oleh Kovalenko",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/oleh-exe/image-morse-codec/issues",
+    "source": "https://github.com/oleh-exe/image-morse-codec"
+  },
+  "require": {
+    "php": ">=8.5",
+    "ext-gd": "*"
+  },
+  "require-dev": {
+    "squizlabs/php_codesniffer": "^4.0",
+    "phpstan/phpstan": "^2.2",
+    "phpunit/phpunit": "^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "ImageMorseCodec\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "phpcs": "phpcs",
+    "phpcbf": "phpcbf",
+    "phpstan": "phpstan analyse"
+  }
+}
