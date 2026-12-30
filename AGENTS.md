@@ -195,7 +195,7 @@ Avoid large refactoring tasks when a focused modification is sufficient.
 - Keep modifications limited to the requested task.
 - Clearly summarize modified files and implementation decisions.
 
-## Codex Workflow
+## Agent Workflow
 
 For every development task:
 
