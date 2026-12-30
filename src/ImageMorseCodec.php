@@ -183,9 +183,10 @@ class ImageMorseCodec
      * @param string $fileFormat
      * @return bool
      */
-    private function file(string $pathToFile,
-                          string $fileFormat): bool
-    {
+    private function file(
+        string $pathToFile,
+        string $fileFormat
+    ): bool {
         $allowedImageSubtypes = [
             'png',
             'jpeg'
@@ -225,7 +226,6 @@ class ImageMorseCodec
             ) {
                 $result = true;
             }
-
         }
 
         return $result;
@@ -316,7 +316,6 @@ class ImageMorseCodec
             if ($y > $imgHeight) {
                 $expr = false;
             }
-
         }
 
         return $indexes;
@@ -396,9 +395,10 @@ class ImageMorseCodec
      * @param array $imageInformation
      * @return bool
      */
-    private function saveFile(array $data,
-                              array $imageInformation): bool
-    {
+    private function saveFile(
+        array $data,
+        array $imageInformation
+    ): bool {
         // Add image file information to the beginning of the array.
         array_unshift(
             $data,
@@ -442,7 +442,6 @@ class ImageMorseCodec
                 $result = false;
                 break;
             }
-
         }
 
         return $result;
@@ -575,7 +574,6 @@ class ImageMorseCodec
                 } else {
                     $i = false;
                 }
-
             }
 
             return $decodedString;
