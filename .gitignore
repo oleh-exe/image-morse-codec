@@ -38,3 +38,7 @@ Thumbs.db
 
 # Local Docker Compose configuration
 /docker-compose.yml
+
+# Ignore all generated benchmark results except .gitkeep
+benchmarks/results/*
+!benchmarks/results/.gitkeep
